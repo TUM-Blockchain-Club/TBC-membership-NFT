@@ -1,0 +1,15 @@
+{
+    "name": "TUM Blockchain - Anna M",
+    "description": "Member of 9",
+    "image": "ipfs://PLACEHOLDER/member_333.png",
+    "attributes": [
+        {
+            "trait_type": "Department",
+            "value": "IT & Dev"
+        },
+        {
+            "trait_type": "Batch",
+            "value": "9"
+        }
+    ]
+}
